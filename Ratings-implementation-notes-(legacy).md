@@ -67,6 +67,16 @@ I fear that only having 10% utility players is missing some 2B/LF types. I may h
 
 I'd love a way to integrate positional bonuses in here, but the 10-80-10 guideline doesn't give us a lot of room. Will likely give D+ to top 10% by RTot and D- to bottom 10%, once I do some studies.
 
+## Live series
+
+The playing time based fallbacks are fine for historical seasons, but work less well for rookie players.
+
+Playing time per slot:
+- Hitters: 607 585 624 575 521 474 439 456 444, 413 298 231 158
+- Pitchers: 171 156 146 136 115, 64 69 64 60 56 61 78 103
+
+Or maybe go over debuts by year, tied by slot, and fallback directly to that?
+
 ## TODO
 
 - Add examples
