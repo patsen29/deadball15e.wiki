@@ -104,6 +104,7 @@ Based off Fangraphs FV reviews, this tries to map WAR in years until FA eligible
 - Catchers actual WAR is about 80% of expected WAR, so we should give them a bonus in grade to account for difficulty of position.
 - Grades consistently have decent WAR scale, so we can grade players' careers retrospectively.
 - Can go through lists trying to find decent cutoffs.
+Source: https://blogs.fangraphs.com/hows-my-driving-2019-top-100-audit/
 
 | Grade |  n |  WAR | Examples          |
 |-------|---:|-----:|-------------------|
@@ -124,10 +125,10 @@ Based off Fangraphs FV reviews, this tries to map WAR in years until FA eligible
 | Bust  |  3 |  0.1 |
 
 ## Career outcomes
-Grades for overall careers (https://bsky.app/profile/jjcoop36.bsky.social/post/3mcx4kqlhws2n)
+Grades for overall careers (Source: https://bsky.app/profile/jjcoop36.bsky.social/post/3mcx4kqlhws2n)
 - 🟦 Superstar: 50+ WAR
 - 🟩 Star: 20-50 WAR
-- 🟨 Solid regular: 10-20 WAR
+- 🟩 Solid regular: 10-20 WAR
 - 🟨 Contributor: 3-10 WAR
 - 🟧 Cup of coffee: <3 WAR
 - 🟥 Bust: <1 WAR or no MLB
