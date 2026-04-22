@@ -96,6 +96,45 @@ Playing time per slot:
 
 Or maybe go over debuts by year, tied by slot, and fallback directly to that?
 
+## Prospect grades
+Based off Fangraphs FV reviews, this tries to map WAR in years until FA eligible to grades.
+
+- Player is evaluated in the year they graduate from the prospect list. That is when they get 130 PA/50 IP/service time.
+- So for 19 grade, we evaluate up to 2025 (so grad+6, unless FA)
+- Catchers actual WAR is about 80% of expected WAR, so we should give them a bonus in grade to account for difficulty of position.
+- Grades consistently have decent WAR scale, so we can grade players' careers retrospectively.
+- Can go through lists trying to find decent cutoffs.
+
+| Grade |  n |  WAR | Examples          |
+|-------|---:|-----:|-------------------|
+| 80    |  2 | 40.9 | Ohtani 40, 41     |
+| 70    |  5 | 27.8 | Soto 36, Acuña 28, Tatis 27, Tucker 25, W.Smith 22 c |
+| 65    |  3 | 25.2 | Chapman 27, Olson 25, Alvarez 24                     |
+| 60    | 18 | 20.4 | Nimmo 22 to Albies 19, Buehler 15 |
+| 55    | 17 | 15.6 |
+| 50    | 25 | 11.8 |
+| 45+   | 12 |  9.3 |
+| 45    | 10 |  8.9 |
+| 40+   | 26 |  3.5 |
+| 40    | 19 |  2.8 |
+| 35+   | 24 |  0.4 |
+| 35    |  4 | -0.4 |
+| Org   | 13 | -1.2 |
+| Inj   |  7 |  0.4 |
+| Bust  |  3 |  0.1 |
+
+## Career outcomes
+Grades for overall careers (https://bsky.app/profile/jjcoop36.bsky.social/post/3mcx4kqlhws2n)
+- 🟦 Superstar: 50+ WAR
+- 🟩 Star: 20-50 WAR
+- 🟨 Solid regular: 10-20 WAR
+- 🟨 Contributor: 3-10 WAR
+- 🟧 Cup of coffee: <3 WAR
+- 🟥 Bust: <1 WAR or no MLB
+
+Compare with BA rank buckets:
+- Top 1-3, top 4-10, top 11-25, top 26-50, top 51-100, unranked
+
 ## TODO
 
 - Add examples
