@@ -23,6 +23,25 @@ This page is to describe how I rate players for Deadball 2
 - IPO = IP × 3 (I usually use IPO instead of innings to avoid fraction issues)
 - careerAddIPO = if (careerIPO < 600) 600 - careerIPO else 0
 
+Also, as a hedge against not using book values unless necessary, this is a table using wOBA to xERA estimations to derive expected ERA by PD, centered around a league average:
+
+| Dice | Exp'd | wOBA | xERA | Range?       |
+|------|------:|------|------|--------------|
+| +d20 |  10.5 | .175 | 2.08 | up to 2.50   |
+| +d12 |   6.5 | .212 | 3.05 | 2.51 to 3.30 |
+| +d8  |   4.5 | .231 | 3.60 | 3.31 to 3.90 |
+| +d4  |   2.5 | .249 | 4.20 | 3.91 to 4.60 |
+| none |     0 | .272 | 5.01 | 4.61 to 5.50 |
+| -d4  |  -2.5 | .295 | 5.90 | 5.51 to 6.25 |
+| -d8  |  -4.5 | .313 | 6.65 | 6.26 to 7.00 |
+| -d12 |  -6.5 | .332 | 7.46 | 7.01 to 8.25 |
+| -d20 | -10.5 | .369 | 9.20 | 8.26 and up  |
+
+- wOBA = [(25 - expd) × .92 + 6 × .7] / 100, assuming 25 BT and 31 OBT, and chart wOBA around .920
+- xERA = lgERA × (wOBA / lgwOBA)^2
+- Assuming +d4 is league average. Implies -d20 is good for position players pitching.
+
+
 ## Traits
 
 For traits, I was hoping to have general guidelines per era, but the year-to-year varies too much, such as getting way too many W- in 2000. So I pick a stat, compare to league average, and then picked adjusted guidelines to get the 10-80-10 split by playing time, roughly. This is based on 2010-2024 data.
