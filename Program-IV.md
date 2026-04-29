@@ -33,7 +33,7 @@ To successfully steal a base requires a two-digit dice roll equal to or less tha
 - 3rd Base--base runner's Speed Rating plus 20
 - Home--base runner's Speed Rating less 10
 
-  A double or triple steal occurs when the lead runner steals the next base. In turn, the other runners steal the base in front of them. Furthermore, a dice roll of No. 66 during any attempted steal results in a successful stolen base and an error, and all runners advance one extra base.
+A double or triple steal occurs when the lead runner steals the next base. In turn, the other runners steal the base in front of them. Furthermore, a dice roll of No. 66 during any attempted steal results in a successful stolen base and an error, and all runners advance one extra base.
 
 ### Strikeout and Control Ratings
   These ratings are derived in the same way as a batter's Power and Speed Ratings. Only in this case the left hand column becomes IP by attaching zeros on to the numbers found in this column, and the numbers across the top become either SO's or BB's depending on which rating is being found, that is, SO's for Strikeout Rating and BB's for Control Rating.
