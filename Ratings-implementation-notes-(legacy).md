@@ -69,6 +69,8 @@ Pitcher hitting is also a cute one. If they have 50 PA, I use their stats verbat
 - careerAdd = 100 - careerPA, min 0
 - regressAvg = .087 + .0085 × IP/G - .001245 × (year - 2010)
 
+Is regressAvg wrong? I also have val regAmount = .115 + .005×ipG - .0006×(year - 1985)
+
 ## Positions
 
 I generally want to keep positions to one thing, though I will consider "secondary positions" as something akin to a trait, so limited to 10% of players. Maybe that's too few.
